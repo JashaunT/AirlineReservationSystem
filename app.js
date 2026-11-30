@@ -13,8 +13,11 @@ app.get("/register", (req, res) => {
     res.render("register");
 });
 app.post("/register", (req, res) => {
+
+ app.post("/register", (req, res) => {
     console.log(req.body);
     res.send("Registration received!");
+});
 });
 app.get("/login", (req, res) => {
     res.render("login");
